@@ -1,0 +1,2 @@
+# SLICC
+Narrative Ledger codebase
