@@ -27,3 +27,5 @@ proposal*
 
 # Frontend build output
 frontend/dist/
+
+!README.md
