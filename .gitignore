@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Env
+.env
+
+# Node
+frontend/node_modules/
+
+# Runtime artifacts
+bundles/
+*.log
+
+# Project writing artifacts
+blog_*
+interim*
+final_report*
+proposal*
+*context*
+
+# Disallow markdown content in this repo snapshot
+*.md
+
+# Frontend build output
+frontend/dist/
